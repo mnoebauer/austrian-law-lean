@@ -14654,6 +14654,9 @@
       "dateien": [
         "AustrianLawLean/BAO/Wiederaufnahme.lean",
         "AustrianLawLean/Faelle/Steuerbescheid.lean"
+      ],
+      "historisch": [
+        "NOR40032049"
       ]
     },
     {

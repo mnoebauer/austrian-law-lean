@@ -50652,6 +50652,14 @@
       "dateien": [
         "AustrianLawLean/StGB/FahrlaessigeToetung.lean"
       ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "ASVG §182",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/ASVG/BemessungUnfall.lean"
+      ]
     }
   ],
   "abdeckung": [

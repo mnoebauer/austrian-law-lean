@@ -413,28 +413,6 @@
       ]
     },
     {
-      "kurz": "EheG",
-      "gesetzesnummer": "10001871",
-      "art": "§",
-      "nummer": "20",
-      "dokumentnummer": "NOR12024733",
-      "dateien": [
-        "AustrianLawLean/EPG/Nichtigkeit.lean"
-      ],
-      "notiz": "Nichtigkeitsgründe abschließend (§§ 21 bis 25), nur als Parallele zu § 19 EPG zitiert (Issue #166)"
-    },
-    {
-      "kurz": "EheG",
-      "gesetzesnummer": "10001871",
-      "art": "§",
-      "nummer": "25",
-      "dokumentnummer": "NOR12024743",
-      "dateien": [
-        "AustrianLawLean/EPG/Nichtigkeit.lean"
-      ],
-      "notiz": "Nichtigkeit wegen Verwandtschaft (Verweis nur auf § 6), nur als Parallele zu § 19 Abs 2 Z 4 EPG zitiert (Issue #166)"
-    },
-    {
       "kurz": "JGG 1988",
       "gesetzesnummer": "10002825",
       "art": "§",
@@ -5215,6 +5193,28 @@
       ]
     },
     {
+      "kurz": "EheG",
+      "gesetzesnummer": "10001871",
+      "art": "§",
+      "nummer": "20",
+      "dokumentnummer": "NOR12024733",
+      "dateien": [
+        "AustrianLawLean/EPG/Nichtigkeit.lean"
+      ],
+      "notiz": "Nichtigkeitsgründe abschließend (§§ 21 bis 25), nur als Parallele zu § 19 EPG zitiert (Issue #166)"
+    },
+    {
+      "kurz": "EheG",
+      "gesetzesnummer": "10001871",
+      "art": "§",
+      "nummer": "25",
+      "dokumentnummer": "NOR12024743",
+      "dateien": [
+        "AustrianLawLean/EPG/Nichtigkeit.lean"
+      ],
+      "notiz": "Nichtigkeit wegen Verwandtschaft (Verweis nur auf § 6), nur als Parallele zu § 19 Abs 2 Z 4 EPG zitiert (Issue #166)"
+    },
+    {
       "kurz": "ABGB",
       "gesetzesnummer": "10001622",
       "art": "§",
@@ -8068,7 +8068,10 @@
       "nummer": "31",
       "dokumentnummer": "NOR40205633",
       "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
         "AustrianLawLean/Faelle/Strafverfuegung.lean",
+        "AustrianLawLean/Fragen/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean",
         "AustrianLawLean/VStG/Verjaehrung.lean",
         "AustrianLawLean/WTBG/Disziplinar.lean"
       ]
@@ -19248,7 +19251,12 @@
       "nummer": "5",
       "dokumentnummer": "NOR40205627",
       "dateien": [
-        "AustrianLawLean/KFG/Zulassungsbesitzer.lean"
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/KFG/Zulassungsbesitzer.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ],
+      "historisch": [
+        "NOR12063087"
       ]
     },
     {
@@ -29185,6 +29193,45 @@
       "notiz": "Naturschutzabgabe, Höhe für das Jahr 2026 (LGBl. Nr. 84/2025): tritt mit Ablauf des 31. 12. 2026 außer Kraft; am 9. 12. 2026 keine Verordnung für 2027 im RIS, das Modell antwortet für 2027 mit geltenderWertNichtGelesen (Grundbetrag des Gesetzes bleibt)."
     },
     {
+      "kurz": "NÖ LAO",
+      "land": "Niederösterreich",
+      "gesetzesnummer": "20001036",
+      "art": "Art",
+      "nummer": "8",
+      "dokumentnummer": "LNO40011445",
+      "dateien": [
+        "AustrianLawLean/LAG/Abfertigung.lean"
+      ],
+      "notiz": "Art. VIII Übergangsbestimmungen zur 19. Novelle, Fassung 1.1.2015 bis 30.6.2021 (aufgehoben durch LGBl. Nr. 51/2021); Abs 2 als Beispiel eines Ausführungsgesetzes zitiert (Stichtag 1.1.2003, Issue #174)",
+      "ausser_kraft": "2021-06-30"
+    },
+    {
+      "kurz": "NÖ LAO",
+      "land": "Niederösterreich",
+      "gesetzesnummer": "20001036",
+      "art": "§",
+      "nummer": "30",
+      "dokumentnummer": "LNO40041369",
+      "dateien": [
+        "AustrianLawLean/LAG/Abfertigung.lean"
+      ],
+      "notiz": "Fassung 9.5.2019 bis 30.6.2021; nur Abs 1 Satz 2 zitiert (40-Jahres-Stufe, „3 % des Jahresentgeltes“, Issue #175)",
+      "ausser_kraft": "2021-06-30"
+    },
+    {
+      "kurz": "NÖ LAO",
+      "land": "Niederösterreich",
+      "gesetzesnummer": "20001036",
+      "art": "§",
+      "nummer": "60a",
+      "dokumentnummer": "LNO40041777",
+      "dateien": [
+        "AustrianLawLean/LAG/Ruhezeit.lean"
+      ],
+      "notiz": "Abs 3: 15. November (Landespatron); Fassung 9.5.2019 bis 30.6.2021; Issue #180",
+      "ausser_kraft": "2021-06-30"
+    },
+    {
       "kurz": "Vbg. NatSchG",
       "gesetzesnummer": "20000466",
       "art": "§",
@@ -35786,9 +35833,21 @@
       "nummer": "17",
       "dokumentnummer": "NOR12063099",
       "dateien": [
-        "AustrianLawLean/LFG/Strafen.lean"
+        "AustrianLawLean/LFG/Strafen.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
       ],
       "notiz": "nur Abs 1 (Verfall) zitiert"
+    },
+    {
+      "kurz": "VStG",
+      "gesetzesnummer": "10005770",
+      "art": "§",
+      "nummer": "16",
+      "dokumentnummer": "NOR12063098",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Strafrahmen.lean"
+      ],
+      "notiz": "nur Abs 2 (Ersatzfreiheitsstrafe) zitiert"
     },
     {
       "kurz": "VGG",
@@ -38052,23 +38111,23 @@
       "kurz": "Höhe der Arbeitsvergütung der Strafgefangenen",
       "gesetzesnummer": "20013082",
       "art": "§",
-      "nummer": "0",
-      "dokumentnummer": "NOR40274978",
-      "dateien": [
-        "AustrianLawLean/StVG/Arbeitsverguetung.lean"
-      ],
-      "notiz": "Promulgationsklausel (Grundlage § 52 Abs 1 und 2 StVG idF BGBl. I Nr. 31/2025), nur zitiert (Issue #164)"
-    },
-    {
-      "kurz": "Höhe der Arbeitsvergütung der Strafgefangenen",
-      "gesetzesnummer": "20013082",
-      "art": "§",
       "nummer": "1",
       "dokumentnummer": "NOR40274976",
       "dateien": [
         "AustrianLawLean/StVG/Arbeitsverguetung.lean"
       ],
       "notiz": "Verordnung BGBl. II Nr. 340/2025, in Kraft seit 1.1.2026: 8,15 bis 12,22 Euro; nur als Wortlaut zitiert, das Modell rechnet mit § 52 Abs 1 StVG"
+    },
+    {
+      "kurz": "Höhe der Arbeitsvergütung der Strafgefangenen",
+      "gesetzesnummer": "20013082",
+      "art": "§",
+      "nummer": "0",
+      "dokumentnummer": "NOR40274978",
+      "dateien": [
+        "AustrianLawLean/StVG/Arbeitsverguetung.lean"
+      ],
+      "notiz": "Promulgationsklausel (Grundlage § 52 Abs 1 und 2 StVG idF BGBl. I Nr. 31/2025), nur zitiert (Issue #164)"
     },
     {
       "kurz": "BKUVG",
@@ -39497,21 +39556,6 @@
       "kurz": "EPG",
       "gesetzesnummer": "20006586",
       "art": "§",
-      "nummer": "43",
-      "dokumentnummer": "NOR40233249",
-      "historisch": [
-        "NOR40154956"
-      ],
-      "dateien": [
-        "AustrianLawLean/EPG/Aufteilung.lean",
-        "AustrianLawLean/EPG/Aufloesung.lean"
-      ],
-      "notiz": "nur Abs 1 Z 27 zitiert (Issue #165); NOR40154956 = Fassung ab 1. 8. 2013 (AdRÄG 2013), gleicher Wortlaut"
-    },
-    {
-      "kurz": "EPG",
-      "gesetzesnummer": "20006586",
-      "art": "§",
       "nummer": "42",
       "dokumentnummer": "NOR40112743",
       "dateien": [
@@ -39529,6 +39573,21 @@
         "AustrianLawLean/Faelle/EingetragenePartnerschaft.lean"
       ],
       "notiz": "nur Abs 5 zitiert (Inkrafttreten des EPaRÄG 2025)"
+    },
+    {
+      "kurz": "EPG",
+      "gesetzesnummer": "20006586",
+      "art": "§",
+      "nummer": "43",
+      "dokumentnummer": "NOR40233249",
+      "historisch": [
+        "NOR40154956"
+      ],
+      "dateien": [
+        "AustrianLawLean/EPG/Aufteilung.lean",
+        "AustrianLawLean/EPG/Aufloesung.lean"
+      ],
+      "notiz": "nur Abs 1 Z 27 zitiert (Issue #165); NOR40154956 = Fassung ab 1. 8. 2013 (AdRÄG 2013), gleicher Wortlaut"
     },
     {
       "kurz": "ABGB",
@@ -39824,18 +39883,6 @@
       "kurz": "NÖ LV 1979",
       "gesetzesnummer": "20000038",
       "art": "Art",
-      "nummer": "11",
-      "dokumentnummer": "LNO40026479",
-      "dateien": [
-        "AustrianLawLean/Landesverfassung/Aufloesung.lean"
-      ],
-      "land": "Niederösterreich",
-      "notiz": "Ausschreibung der regulären Wahl, Obergrenze Ablauf des fünften Jahres (geltend seit 30. 12. 2017)"
-    },
-    {
-      "kurz": "NÖ LV 1979",
-      "gesetzesnummer": "20000038",
-      "art": "Art",
       "nummer": "26",
       "dokumentnummer": "LNO40029398",
       "dateien": [
@@ -39892,6 +39939,18 @@
       ],
       "land": "Niederösterreich",
       "notiz": "Größe von Landtag und Landesregierung, Wahlmodus; Wahlalter und Wahlperiode (geltend seit 1. 6. 2022)"
+    },
+    {
+      "kurz": "NÖ LV 1979",
+      "gesetzesnummer": "20000038",
+      "art": "Art",
+      "nummer": "11",
+      "dokumentnummer": "LNO40026479",
+      "dateien": [
+        "AustrianLawLean/Landesverfassung/Aufloesung.lean"
+      ],
+      "land": "Niederösterreich",
+      "notiz": "Ausschreibung der regulären Wahl, Obergrenze Ablauf des fünften Jahres (geltend seit 30. 12. 2017)"
     },
     {
       "kurz": "Oö. L-VG",
@@ -40378,18 +40437,6 @@
       ],
       "land": "Tirol",
       "notiz": "Antrag mit zehn Unterschriften, Beschluss mit Zustimmung von mindestens zehn Abgeordneten (Lesart Art 23 Abs 8; geltend seit 1. 9. 2026)"
-    },
-    {
-      "kurz": "Tiroler Landtag Geschäftsordnung 2015",
-      "gesetzesnummer": "20000605",
-      "art": "§",
-      "nummer": "61",
-      "dokumentnummer": "LTI40055411",
-      "dateien": [
-        "AustrianLawLean/Landesverfassung/Untersuchung.lean"
-      ],
-      "land": "Tirol",
-      "notiz": "Abs 1 (Beschlusserfordernisse, Vorbehalt „soweit verfassungsgesetzlich nichts anderes bestimmt ist“), nur zitiert (Issue #169)"
     },
     {
       "kurz": "Vlbg. LV",
@@ -41392,6 +41439,17 @@
       "notiz": "Abs 3 (Aufhebung der Landarbeitsordnungen mit 30.6.2021, Rechtsnatur), Abs 22 (§ 107 Abs 2 und 4 rückwirkend ab 1.7.2025, Übergangsrecht), Abs 23 (§ 95 Abs 1 Z 4 lit a und Abs 5 ab 1.1.2028)"
     },
     {
+      "kurz": "LAG 2021",
+      "gesetzesnummer": "20011524",
+      "art": "§",
+      "nummer": "86",
+      "dokumentnummer": "NOR40268877",
+      "dateien": [
+        "AustrianLawLean/LAG/Abfertigung.lean"
+      ],
+      "notiz": "nur Abs 1 zitiert (Abschnitt 9 gilt nicht für Arbeitsverhältnisse nach § 111); Issue #174"
+    },
+    {
       "kurz": "PStG 2013",
       "gesetzesnummer": "20008228",
       "art": "§",
@@ -41725,17 +41783,6 @@
         "AustrianLawLean/PStG/Vornamen.lean"
       ],
       "notiz": "PStG-DV 2013 Eingang (Promulgationsklausel): „Auf Grund des Personenstandsgesetzes 2013“; Issue #182"
-    },
-    {
-      "kurz": "SchOG",
-      "gesetzesnummer": "10009265",
-      "art": "§",
-      "nummer": "1",
-      "dokumentnummer": "NOR40197604",
-      "dateien": [
-        "AustrianLawLean/SchOG/Grundsatz.lean"
-      ],
-      "notiz": "nur Abs 2 zitiert (Verfassungsbestimmung: §§ 8a, 8b, 8e, 14, 21, 21h, 27, 33, 51 unmittelbar anzuwendendes Bundesrecht; Issue #188)"
     },
     {
       "kurz": "SchOG",
@@ -42231,54 +42278,310 @@
       ]
     },
     {
-      "kurz": "LAG 2021",
-      "gesetzesnummer": "20011524",
+      "kurz": "SchOG",
+      "gesetzesnummer": "10009265",
+      "art": "§",
+      "nummer": "1",
+      "dokumentnummer": "NOR40197604",
+      "dateien": [
+        "AustrianLawLean/SchOG/Grundsatz.lean"
+      ],
+      "notiz": "nur Abs 2 zitiert (Verfassungsbestimmung: §§ 8a, 8b, 8e, 14, 21, 21h, 27, 33, 51 unmittelbar anzuwendendes Bundesrecht; Issue #188)"
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "5",
+      "dokumentnummer": "NOR40279501",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/Fragen/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Verbote.lean"
+      ],
+      "historisch": [
+        "NOR40240854"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "10",
+      "dokumentnummer": "NOR40259006",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Registrierung.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "36",
+      "dokumentnummer": "NOR40279507",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/Fragen/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Probenahme.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "38",
+      "dokumentnummer": "NOR40279495",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "39",
+      "dokumentnummer": "NOR40279509",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "41",
+      "dokumentnummer": "NOR40095646",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "62",
+      "dokumentnummer": "NOR40259018",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ],
+      "bekannt": [
+        "NOR40279512"
+      ],
+      "historisch": [
+        "NOR40192360",
+        "NOR40176712",
+        "NOR40122315"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "64",
+      "dokumentnummer": "NOR40240883",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ],
+      "bekannt": [
+        "NOR40279513"
+      ],
+      "historisch": [
+        "NOR40176714",
+        "NOR40163938"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "66",
+      "dokumentnummer": "NOR40259019",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ],
+      "bekannt": [
+        "NOR40279499"
+      ],
+      "historisch": [
+        "NOR40240884",
+        "NOR40176715",
+        "NOR40122319"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "81",
+      "dokumentnummer": "NOR40153560",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "82",
+      "dokumentnummer": "NOR40074178",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "83",
+      "dokumentnummer": "NOR40074179",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "84",
+      "dokumentnummer": "NOR40074180",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ],
+      "notiz": "gelesen, nicht modelliert (nur als Name in § 87 und Annahme 5)"
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "85",
+      "dokumentnummer": "NOR40080948",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
       "art": "§",
       "nummer": "86",
-      "dokumentnummer": "NOR40268877",
+      "dokumentnummer": "NOR40163942",
       "dateien": [
-        "AustrianLawLean/LAG/Abfertigung.lean"
-      ],
-      "notiz": "nur Abs 1 zitiert (Abschnitt 9 gilt nicht für Arbeitsverhältnisse nach § 111); Issue #174"
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
     },
     {
-      "kurz": "NÖ LAO",
-      "land": "Niederösterreich",
-      "gesetzesnummer": "20001036",
-      "art": "Art",
-      "nummer": "8",
-      "dokumentnummer": "LNO40011445",
-      "dateien": [
-        "AustrianLawLean/LAG/Abfertigung.lean"
-      ],
-      "notiz": "Art. VIII Übergangsbestimmungen zur 19. Novelle, Fassung 1.1.2015 bis 30.6.2021 (aufgehoben durch LGBl. Nr. 51/2021); Abs 2 als Beispiel eines Ausführungsgesetzes zitiert (Stichtag 1.1.2003, Issue #174)",
-      "ausser_kraft": "2021-06-30"
-    },
-    {
-      "kurz": "NÖ LAO",
-      "land": "Niederösterreich",
-      "gesetzesnummer": "20001036",
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
       "art": "§",
-      "nummer": "30",
-      "dokumentnummer": "LNO40041369",
+      "nummer": "87",
+      "dokumentnummer": "NOR40074184",
       "dateien": [
-        "AustrianLawLean/LAG/Abfertigung.lean"
-      ],
-      "notiz": "Fassung 9.5.2019 bis 30.6.2021; nur Abs 1 Satz 2 zitiert (40-Jahres-Stufe, „3 % des Jahresentgeltes“, Issue #175)",
-      "ausser_kraft": "2021-06-30"
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
     },
     {
-      "kurz": "NÖ LAO",
-      "land": "Niederösterreich",
-      "gesetzesnummer": "20001036",
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
       "art": "§",
-      "nummer": "60a",
-      "dokumentnummer": "LNO40041777",
+      "nummer": "90",
+      "dokumentnummer": "NOR40279514",
       "dateien": [
-        "AustrianLawLean/LAG/Ruhezeit.lean"
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/Fragen/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Massnahmen.lean",
+        "AustrianLawLean/LMSVG/Registrierung.lean",
+        "AustrianLawLean/LMSVG/Strafrahmen.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
       ],
-      "notiz": "Abs 3: 15. November (Landespatron); Fassung 9.5.2019 bis 30.6.2021; Issue #180",
-      "ausser_kraft": "2021-06-30"
+      "historisch": [
+        "NOR40259021",
+        "NOR40240893",
+        "NOR40192363",
+        "NOR40153561",
+        "NOR40122351",
+        "NOR40175754",
+        "NOR40163943"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "92",
+      "dokumentnummer": "NOR40074189",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "93",
+      "dokumentnummer": "NOR40074190",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "kurz": "LMSVG",
+      "gesetzesnummer": "20004546",
+      "art": "§",
+      "nummer": "95",
+      "dokumentnummer": "NOR40279515",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean",
+        "AustrianLawLean/LMSVG/Verbote.lean"
+      ]
+    },
+    {
+      "kurz": "VStG",
+      "gesetzesnummer": "10005770",
+      "art": "§",
+      "nummer": "1",
+      "dokumentnummer": "NOR40147705",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/Fragen/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Strafrahmen.lean"
+      ]
+    },
+    {
+      "kurz": "VStG",
+      "gesetzesnummer": "10005770",
+      "art": "§",
+      "nummer": "9",
+      "dokumentnummer": "NOR40095483",
+      "dateien": [
+        "AustrianLawLean/Faelle/Lebensmittel.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "kurz": "VStG",
+      "gesetzesnummer": "10005770",
+      "art": "§",
+      "nummer": "27",
+      "dokumentnummer": "NOR40205631",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "kurz": "Tiroler Landtag Geschäftsordnung 2015",
+      "gesetzesnummer": "20000605",
+      "art": "§",
+      "nummer": "61",
+      "dokumentnummer": "LTI40055411",
+      "dateien": [
+        "AustrianLawLean/Landesverfassung/Untersuchung.lean"
+      ],
+      "land": "Tirol",
+      "notiz": "Abs 1 (Beschlusserfordernisse, Vorbehalt „soweit verfassungsgesetzlich nichts anderes bestimmt ist“), nur zitiert (Issue #169)"
     },
     {
       "kurz": "LAG 1984",
@@ -50070,6 +50373,167 @@
       "gericht": "Vwgh",
       "dateien": [
         "AustrianLawLean/SchOG/Zugang.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §5",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verbote.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §5",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verbote.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §90",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Strafrahmen.lean",
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §92",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "VStG §9",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §81",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §82",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §85",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §86",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §86",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Gerichtlich.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §36",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Probenahme.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §38",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §39",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §41",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Massnahmen.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §10",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Registrierung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §10",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Registrierung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §62",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §64",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §64",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "LMSVG §66",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Valorisierung.lean"
       ]
     }
   ],

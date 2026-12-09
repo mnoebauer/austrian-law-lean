@@ -50727,6 +50727,14 @@
       "dateien": [
         "AustrianLawLean/Pruefungen/Mietvertragscheck.lean"
       ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "MRG §29 Abs2",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/Pruefungen/Mietvertragscheck.lean"
+      ]
     }
   ],
   "abdeckung": [

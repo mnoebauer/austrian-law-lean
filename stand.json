@@ -50668,6 +50668,14 @@
       "dateien": [
         "AustrianLawLean/StVO/Verkehrsfremd.lean"
       ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "VStG §5 Abs1a",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
     }
   ],
   "abdeckung": [

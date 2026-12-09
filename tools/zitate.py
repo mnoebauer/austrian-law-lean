@@ -37,7 +37,8 @@ LAND = {"LWI": "LrW", "LNO": "LrNO", "LOO": "LrOO", "LSB": "LrSbg", "LST": "LrSt
 def url(nr: str) -> str:
     if nr.startswith("NOR"):
         return f"https://www.ris.bka.gv.at/Dokumente/Bundesnormen/{nr}/{nr}.html"
-    return f"https://www.ris.bka.gv.at/Dokumente/{LAND[nr[:3]]}/{nr}/{nr}.html"
+    # Das RIS leitet die alten Pfade (LrW, LrNO, …) per 301 auf http:// …/Landesnormen/ um; direkt https verwenden.
+    return f"https://www.ris.bka.gv.at/Dokumente/Landesnormen/{nr}/{nr}.html"
 
 
 def text(nr: str) -> str:

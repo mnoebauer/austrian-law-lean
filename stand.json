@@ -42571,7 +42571,11 @@
         "AustrianLawLean/Faelle/Lebensmittel.lean",
         "AustrianLawLean/Fragen/Lebensmittel.lean",
         "AustrianLawLean/LMSVG/Strafrahmen.lean"
-      ]
+      ],
+      "historisch": [
+        "NOR12063083"
+      ],
+      "notiz": "Altfassung NOR12063083 (Fassung 1. 6. 2012, „zur Zeit der Fällung des Bescheides in erster Instanz“, bis zur Novelle BGBl. I Nr. 33/2013) in LMSVG/Strafrahmen.lean als Normgeschichte zitiert (Issue #247)."
     },
     {
       "kurz": "VStG",
@@ -50696,6 +50700,14 @@
       "gericht": "Vfgh",
       "dateien": [
         "AustrianLawLean/Grundlagen/Stufenbau.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "VStG §1 Abs2",
+      "gericht": "Vwgh",
+      "dateien": [
+        "AustrianLawLean/LMSVG/Strafrahmen.lean"
       ]
     }
   ],

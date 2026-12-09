@@ -41104,6 +41104,7 @@
       "nummer": "12",
       "dokumentnummer": "NOR40211944",
       "dateien": [
+        "AustrianLawLean/Grundlagen/Stufenbau.lean",
         "AustrianLawLean/LAG/Arbeitszeit.lean"
       ],
       "notiz": "Art 12 B-VG: kennt für das LAG keine Grundsatzgesetzgebung mehr; zitiert für die Rechtsnatur des LAG"
@@ -42856,6 +42857,17 @@
       ],
       "notiz": "Lebensmittelgesetz 1975, aufgehoben durch BGBl. I Nr. 13/2006 (LMSVG), außer Kraft mit 20. 1. 2006; nur zur Normgeschichte von § 92 und § 90 Abs 8 LMSVG zitiert (Issue #243), im RIS nur mit --datum 2005-12-31 abrufbar",
       "ausser_kraft": "2006-01-20"
+    },
+    {
+      "kurz": "B-VG",
+      "gesetzesnummer": "10000138",
+      "art": "Art",
+      "nummer": "16",
+      "dokumentnummer": "NOR40152500",
+      "dateien": [
+        "AustrianLawLean/Grundlagen/Stufenbau.lean"
+      ],
+      "notiz": "Art 16 Abs 4 B-VG: Übergang der Zuständigkeit auf den Bund, Maßnahme des Bundes tritt mit der des Landes außer Kraft"
     }
   ],
   "judikatur": [
@@ -50675,6 +50687,22 @@
       "gericht": "Vwgh",
       "dateien": [
         "AustrianLawLean/LMSVG/Verfolgung.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "B-VG Art12",
+      "gericht": "Vfgh",
+      "dateien": [
+        "AustrianLawLean/Grundlagen/Stufenbau.lean"
+      ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "B-VG Art15 Abs6",
+      "gericht": "Vfgh",
+      "dateien": [
+        "AustrianLawLean/Grundlagen/Stufenbau.lean"
       ]
     }
   ],

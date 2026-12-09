@@ -42972,6 +42972,17 @@
         "AustrianLawLean/VZKG/Basiskonto.lean"
       ],
       "notiz": "VZKG-V § 3 (Inkrafttreten); Issue #57"
+    },
+    {
+      "kurz": "AsylG 2005",
+      "gesetzesnummer": "20004240",
+      "art": "§",
+      "nummer": "75",
+      "dokumentnummer": "NOR40278146",
+      "dateien": [
+        "AustrianLawLean/AsylG/Schutzstatus.lean"
+      ],
+      "notiz": "Abs 32 bis 36 (Übergangsrecht Novelle 2026) zitiert"
     }
   ],
   "judikatur": [

@@ -50660,6 +50660,14 @@
       "dateien": [
         "AustrianLawLean/ASVG/BemessungUnfall.lean"
       ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "StVO 1960 §82",
+      "gericht": "Lvwg",
+      "dateien": [
+        "AustrianLawLean/StVO/Verkehrsfremd.lean"
+      ]
     }
   ],
   "abdeckung": [

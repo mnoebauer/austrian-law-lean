@@ -50804,6 +50804,15 @@
       "dateien": [
         "AustrianLawLean/KAKuG/Aufnahme.lean"
       ]
+    },
+    {
+      "gesichtet": [],
+      "norm": "ZaDiG 2018 §68",
+      "gericht": "Justiz",
+      "dateien": [
+        "AustrianLawLean/Faelle/Phishing.lean",
+        "AustrianLawLean/ZaDiG/NichtAutorisiert.lean"
+      ]
     }
   ],
   "abdeckung": [

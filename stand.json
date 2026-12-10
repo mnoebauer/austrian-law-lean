@@ -43092,6 +43092,17 @@
         "AustrianLawLean/OeZG/Offenhaltezeiten.lean"
       ],
       "notiz": "Abs 2 (Bäckereien Samstag ab 5.30 Uhr) zitiert (Issue #51)"
+    },
+    {
+      "kurz": "WGG",
+      "gesetzesnummer": "10011509",
+      "art": "§",
+      "nummer": "39",
+      "dokumentnummer": "NOR40268886",
+      "dateien": [
+        "AustrianLawLean/WGG/Finanzierungsbeitrag.lean"
+      ],
+      "notiz": "Übergangsbestimmungen; Abs 27 (Rückzahlung bei vor dem 1. 7. 2000 bezogenen Baulichkeiten) zitiert, nicht modelliert (Issue #65)"
     }
   ],
   "judikatur": [
